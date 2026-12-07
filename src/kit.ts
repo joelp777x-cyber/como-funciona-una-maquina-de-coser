@@ -9,16 +9,27 @@ export type Resalte =
 export const COL: Record<string, V3> = {
   carcasa: [47, 72, 88],
   carcasa2: [34, 51, 63],
+  carcasa3: [63, 92, 111],
   metal: [185, 194, 204],
   metal2: [111, 122, 134],
+  metal3: [214, 221, 229],
   laton: [201, 162, 74],
+  laton2: [168, 132, 62],
   aguja: [223, 230, 238],
   hilo: [224, 87, 79],
+  hilo2: [255, 148, 138],
   canilla: [240, 230, 207],
   tela: [243, 226, 182],
+  tela2: [226, 203, 156],
   punto: [192, 57, 43],
   mesa: [141, 153, 166],
+  mesa2: [112, 124, 136],
+  sombra: [22, 27, 34],
+  goma: [40, 44, 50],
+  motor: [58, 64, 72],
+  tornillo: [214, 220, 227],
 };
+
 
 const D = Math.PI / 180;
 const SC = 1.35;

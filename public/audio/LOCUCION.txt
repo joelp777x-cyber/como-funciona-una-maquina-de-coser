@@ -1,0 +1,10 @@
+LOCUCIÓN PARA ELEVENLABS (o Piper)
+===================================
+
+Cómo usarlo: pega SOLO el bloque de abajo en ElevenLabs.
+Idioma: español. Voz: masculina, rápida, de narrador de historias.
+Velocidad 1,1x. Objetivo: 31 a 33 segundos (el video dura 35).
+Exporta en MP3 y guárdalo como public/audio/voz.mp3
+
+
+La puntada no la hace la aguja: la hace un gancho que gira escondido debajo de la placa. Abrimos la máquina: el brazo esconde la barra de la aguja, el tensor y el gancho. En cada puntada la aguja baja una vez, y el gancho da una vuelta entera debajo de la tela. Cuando la aguja sube, el hilo forma una lazada, y el gancho la arrastra alrededor de la canilla. El hilo de arriba y el hilo de la canilla se cruzan en el medio de la tela: ese cruce es la puntada. Una placa con dientes sube, avanza, baja y vuelve, y mueve la tela una puntada. Una vuelta de la rueda es una puntada. Si el gancho llega tarde, la puntada se traba.
